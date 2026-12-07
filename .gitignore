@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Crash dumps and local outputs
+core
+core.*
+results/
+
+# OS metadata
+.DS_Store
+Thumbs.db
